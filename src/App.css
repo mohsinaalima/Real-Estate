@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: url("/images/header_img.png"); /* ✅ from public folder */
+  background-size: cover; /* stretch to cover */
+  background-position: center; /* center image */
+  background-repeat: no-repeat; /* no repeat */
+}
